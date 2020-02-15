@@ -1,8 +1,8 @@
 Playground: 
-https://xss-game.appspot.com/
-https://www.codingame.com/playgrounds/154/sql-injection-demo/sql-injection
-https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data
-http://demo.testfire.net/
+https://xss-game.appspot.com/  
+https://www.codingame.com/playgrounds/154/sql-injection-demo/sql-injection  
+https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data  
+http://demo.testfire.net/  
 
 Additional Tutorial:
 https://owasp.org/www-project-cheat-sheets/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
